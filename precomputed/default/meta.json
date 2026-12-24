@@ -1,7 +1,7 @@
 {
   "format_version": 1,
-  "generated_at": "2026-12-23T02:44:14+00:00",
-  "data_as_of": "2026-12-21T00:00:00",
+  "generated_at": "2026-12-24T02:53:38+00:00",
+  "data_as_of": "2026-12-23T00:00:00",
   "horizon_days": 21,
   "settings": {
     "tickers": [
@@ -44,8 +44,8 @@
     "Portfolio"
   ],
   "failures": {},
-  "runtime_seconds": 122,
-  "code_commit": "29bff7e",
+  "runtime_seconds": 108,
+  "code_commit": "33f0550",
   "python": "3.12.16",
   "torch": "2.15.0+cpu",
   "arch": "9.0.0"
